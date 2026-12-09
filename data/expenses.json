@@ -1,0 +1,16 @@
+[
+  {
+    "id": "0a47f639-65c3-4bf9-8d6d-df379212437e",
+    "description": "Lunch with team",
+    "amount": 12.5,
+    "category": "food",
+    "date": "2026-12-09"
+  },
+  {
+    "id": "30aa2303-716d-4f78-b67b-ce07698a8be4",
+    "description": "Rent 2026-12-01",
+    "amount": 950,
+    "category": "housing",
+    "date": "2026-12-09"
+  }
+]
